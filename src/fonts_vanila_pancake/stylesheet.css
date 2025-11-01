@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Vanilla Pancake';
+    src: url('VanillaPancakeRegular.woff2') format('woff2'),
+        url('VanillaPancakeRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

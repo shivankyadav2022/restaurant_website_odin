@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'Vanilla Pancake';
+    src: url('fonts_vanila_pancake/VanillaPancakeRegular.woff2') format('woff2'),
+        url('fonts_vanila_pancake/VanillaPancakeRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+  background-color: rgb(176, 38, 31);
+  color: rgb(245, 240, 230);
+  font-family: 'Poppins', sans-serif;
+}
+#content{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    align-items: center;
+    background-color: rgb(160, 109, 58);
+}
+
+header{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(176, 38, 31);
+}
+
+#home-image{
+    width:50%;
+    height:50%;
+    text-align: center;
+}
+
+
+.home-image-container{
+     text-align: center;
+}
+
+.restaurant-name{
+    font-family: 'Vanilla Pancake' ;
+    font-size: 4em;
+    margin:10px;
+    color: rgb(255, 230, 200);
+}
+
+button {
+  background-color: rgb(240, 178, 122);
+  color: rgb(60, 30, 20);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}

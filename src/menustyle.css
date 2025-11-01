@@ -1,0 +1,44 @@
+.menu-item-image{
+    height:20vh;
+    width:20vh;
+}
+
+.menu-item-title{
+    font-weight:900;
+}
+
+.menu-item-description{
+    color: rgb(215, 211, 203);;
+}
+
+.menu-item-price{
+    color: rgb(177, 175, 171);;
+    font-style:italic;
+}
+
+.menu-items-container{
+    display:flex;
+    align-items: center;
+    gap:20px;
+    border: 2px solid black;
+    border-radius: 5px;
+    box-shadow: 5px 10px 10px rgba(0,0,0,3);
+    width:80vh;
+}
+
+.menu-item-all-text{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.master-container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px; 
+    align-items: center; 
+    padding: 20px;
+    width:100vw;
+    justify-content: center;
+    text-align: center;
+}   
